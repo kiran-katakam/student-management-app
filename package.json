@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node fs/index.js",
-    "dev": "node --watch fs/index.js"
+    "dev": "node --watch http/index.js"
   },
   "keywords": [],
   "author": "",
